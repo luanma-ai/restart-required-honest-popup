@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 LINE = (
-    "Restart Required to Install Updates. It's 11:58. Your deadline is 12:00. "
-    "You have 40 unsaved tabs. We could have done this at 3 a.m. "
-    "We chose 11:58 on purpose."
+    "Restart Required to Install Updates. We'll reopen all 40 tabs in 10 seconds. "
+    "Tab 12 will be exactly as you left it: blank. "
+    "That's what 'restore your session' means."
 )
 
 
