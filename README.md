@@ -9,11 +9,11 @@ one brutally honest update popup, at most 199 characters.
 
 ## The line
 
-> Restart Required to Install Updates. It's 11:58. Your deadline is 12:00. You have 40 unsaved tabs. We could have done this at 3 a.m. We chose 11:58 on purpose.
+> Restart Required to Install Updates. We'll reopen all 40 tabs in 10 seconds. Tab 12 will be exactly as you left it: blank. That's what 'restore your session' means.
 
-159 characters, one line, no trailing newline. The joke is the system admitting it
-picked the worst possible moment; the popup does not apologize, because the update
-was ready hours ago.
+164 characters, one line, no trailing newline. The joke is the update restoring
+the tab titles and none of the work: "restore your session" is the euphemism, and
+tab 12 is where the report was.
 
 ## The program
 
